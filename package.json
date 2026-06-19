@@ -66,13 +66,13 @@
     "picocolors": "^1.1.1",
     "playwright-chromium": "^1.50.1",
     "prettier": "3.5.3",
-    "rollup": "^4.40.0",
+    "rollup": "^4.59.0",
     "simple-git-hooks": "^2.13.0",
     "tsx": "^4.19.4",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.33.1",
     "vite": "workspace:*",
-    "vitest": "^3.2.2"
+    "vitest": "^3.2.6"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec lint-staged --concurrent false"
